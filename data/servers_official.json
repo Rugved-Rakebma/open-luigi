@@ -1,0 +1,295 @@
+{
+  "servers": [
+    {
+      "name": "Browserbase",
+      "brandFetch": "browserbase.com",
+      "description": "Cloud browser automation with AI-powered web interaction, data extraction, and parallel session management",
+      "serverCategory": "web-automation",
+      "useCases": [
+        "AI-powered browser automation and web agents",
+        "Web scraping and data extraction at scale",
+        "End-to-end testing and QA automation",
+        "Session recording and debugging workflows",
+        "Multi-session parallel browser orchestration"
+      ],
+      "tags": ["automation", "browser", "web-scraping", "testing", "ai-agents", "cloud", "stagehand", "sessions", "playwright"],
+      "metadata": {
+        "transportMethod": "stdio",
+        "authMethod": "api_key",
+        "npmPackage": "@browserbasehq/mcp-server-browserbase",
+        "httpsUrl": null,
+        "version": "latest",
+        "lastUpdated": "2025-09-25",
+        "provider": "Browserbase",
+        "credentialDocs": {
+          "BROWSERBASE_API_KEY": "https://www.browserbase.com/overview",
+          "BROWSERBASE_PROJECT_ID": "https://www.browserbase.com/overview",
+          "GEMINI_API_KEY": "https://aistudio.google.com/app/apikey"
+        }
+      },
+      "toolsInfo": {
+        "count": 17,
+        "summary": "Web automation (navigate, act, extract, observe), session management (single & multi-session), screenshot capture, cookie manipulation, context persistence, and JavaScript execution",
+        "list": [
+          "browserbase_stagehand_navigate",
+          "browserbase_stagehand_act",
+          "browserbase_stagehand_extract",
+          "browserbase_stagehand_observe",
+          "browserbase_screenshot",
+          "browserbase_session_create",
+          "browserbase_session_close",
+          "multi_browserbase_stagehand_session_create",
+          "multi_browserbase_stagehand_session_list",
+          "multi_browserbase_stagehand_session_close",
+          "multi_browserbase_stagehand_navigate_session",
+          "multi_browserbase_stagehand_act_session",
+          "multi_browserbase_stagehand_extract_session",
+          "multi_browserbase_stagehand_observe_session",
+          "browserbase_cookies_add",
+          "browserbase_context_create",
+          "browserbase_evaluate"
+        ]
+      },
+      "config": {
+        "browserbase-mcp-server": {
+          "command": "npx",
+          "args": [
+            "@browserbasehq/mcp-server-browserbase"
+          ],
+          "env": {
+            "BROWSERBASE_API_KEY": "your_api_key_here",
+            "BROWSERBASE_PROJECT_ID": "your_project_id_here",
+            "GEMINI_API_KEY": "your_gemini_api_key_here"
+          }
+        }
+      }
+    },
+    {
+      "name": "Firecrawl",
+      "brandFetch": "firecrawl.dev",
+      "description": "LLM-ready web scraping, crawling, search, and structured data extraction from any website",
+      "serverCategory": "data-extraction",
+      "useCases": [
+        "LLM-ready web scraping and content extraction",
+        "Lead enrichment and business intelligence",
+        "SEO analysis and competitive research",
+        "Deep research across multiple sources",
+        "Content aggregation and monitoring"
+      ],
+      "tags": ["web-scraping", "crawling", "data-extraction", "search", "content", "llm-ready", "markdown", "seo", "research"],
+      "metadata": {
+        "transportMethod": "http",
+        "authMethod": "api_key",
+        "npmPackage": null,
+        "httpsUrl": "https://mcp.firecrawl.dev/{FIRECRAWL_API_KEY}/v2/mcp",
+        "version": "latest",
+        "lastUpdated": "2025-09-15",
+        "provider": "Firecrawl",
+        "credentialDocs": {
+          "FIRECRAWL_API_KEY": "https://www.firecrawl.dev/app"
+        }
+      },
+      "toolsInfo": {
+        "count": 10,
+        "summary": "Web scraping (single & batch), site mapping and discovery, web search with content extraction, comprehensive crawling, structured data extraction, deep multi-source research, and LLMs.txt generation",
+        "list": [
+          "firecrawl_scrape",
+          "firecrawl_batch_scrape",
+          "firecrawl_check_batch_status",
+          "firecrawl_map",
+          "firecrawl_search",
+          "firecrawl_crawl",
+          "firecrawl_check_crawl_status",
+          "firecrawl_extract",
+          "firecrawl_deep_research",
+          "firecrawl_generate_llmstxt"
+        ]
+      },
+      "config": {
+        "firecrawl-mcp-server": {
+          "url": "https://mcp.firecrawl.dev/{FIRECRAWL_API_KEY}/v2/mcp"
+        }
+      },
+      "notes": "Replace {FIRECRAWL_API_KEY} with your actual API key."
+    },
+    {
+      "name": "Perplexity",
+      "brandFetch": "perplexity.ai",
+      "description": "Real-time web search and research powered by Perplexity AI's Sonar API",
+      "serverCategory": "search",
+      "useCases": [
+        "Real-time web search and information retrieval",
+        "Fact-checking and research assistance",
+        "Conversational search with citations",
+        "Current events and news monitoring",
+        "Grounded AI responses with source attribution"
+      ],
+      "tags": ["search", "ai", "research", "real-time", "sonar", "information-retrieval", "grounded-llm", "citations", "news"],
+      "metadata": {
+        "transportMethod": "stdio",
+        "authMethod": "api_key",
+        "npmPackage": "server-perplexity-ask",
+        "httpsUrl": null,
+        "version": "latest",
+        "lastUpdated": "2025-09-01",
+        "provider": "Perplexity",
+        "credentialDocs": {
+          "PERPLEXITY_API_KEY": "https://perplexity.ai/account/api"
+        }
+      },
+      "toolsInfo": {
+        "count": 1,
+        "summary": "Conversational web search with real-time information retrieval and synthesis",
+        "list": [
+          "perplexity_ask"
+        ]
+      },
+      "config": {
+        "perplexity-ask-mcp-server": {
+          "command": "npx",
+          "args": [
+            "server-perplexity-ask"
+          ],
+          "env": {
+            "PERPLEXITY_API_KEY": "your_api_key_here"
+          }
+        }
+      }
+    },
+    {
+      "name": "Tavily",
+      "brandFetch": "tavily.com",
+      "description": "Real-time web search, extraction, mapping, and crawling optimized for AI agents and LLMs.",
+      "serverCategory": "search",
+      "useCases": [
+        "Perform real-time web searches with AI-optimized results",
+        "Extract structured content and data from web pages",
+        "Map website structures and discover related content",
+        "Crawl multiple pages for comprehensive data collection",
+        "Build AI research assistants with citation support"
+      ],
+      "tags": [
+        "web-search",
+        "data-extraction",
+        "web-crawling",
+        "ai-agents",
+        "real-time",
+        "citations",
+        "research",
+        "content-mapping"
+      ],
+      "metadata": {
+        "transportMethod": "http",
+        "authMethod": "api_key",
+        "npmPackage": null,
+        "httpsUrl": "https://mcp.tavily.com/mcp/?tavilyApiKey={TAVILY_API_KEY}",
+        "version": "latest",
+        "lastUpdated": "2025-08-01",
+        "provider": "Tavily AI",
+        "credentialDocs": {
+          "TAVILY_API_KEY": "https://app.tavily.com/home"
+        }
+      },
+      "toolsInfo": {
+        "count": 4,
+        "summary": "Web search, content extraction, site mapping, and multi-page crawling tools optimized for AI workflows",
+        "list": [
+          "tavily-search",
+          "tavily-extract",
+          "tavily-map",
+          "tavily-crawl"
+        ]
+      },
+      "config": {
+        "tavily": {
+          "url": "https://mcp.tavily.com/mcp/?tavilyApiKey={TAVILY_API_KEY}"
+        }
+      },
+      "notes": "Replace {TAVILY_API_KEY} with your actual API key in the URL."
+    },
+    {
+      "name": "Sequential Thinking",
+      "brandFetch": "anthropic.com",
+      "description": "Implements a structured sequential thinking process for breaking down complex problems, iteratively refining solutions, and exploring multiple reasoning paths with dynamic adaptation.",
+      "serverCategory": "ai-reasoning",
+      "useCases": [
+        "Breaking down complex analytical problems into manageable sequential steps",
+        "Iteratively refining solutions through structured thought processes",
+        "Exploring multiple branching reasoning paths for comprehensive problem-solving",
+        "Generating and verifying solution hypotheses with dynamic thought adjustment",
+        "Conducting semantic analysis with cognitive processing tools"
+      ],
+      "tags": ["reasoning", "problem-solving", "sequential-thinking", "cognitive-processing", "semantic-analysis", "iterative-refinement", "branching-logic", "hypothesis-generation", "thought-process", "analytical-tools", "structured-reasoning", "anthropic"],
+      "metadata": {
+        "transportMethod": "stdio",
+        "authMethod": "none",
+        "npmPackage": "@modelcontextprotocol/server-sequential-thinking",
+        "httpsUrl": null,
+        "version": "latest",
+        "lastUpdated": "2024-12-16",
+        "provider": "Anthropic",
+        "credentialDocs": {
+          "DISABLE_THOUGHT_LOGGING": "https://github.com/modelcontextprotocol/servers/tree/HEAD/src/sequentialthinking"
+        }
+      },
+      "toolsInfo": {
+        "count": 1,
+        "summary": "Provides a sequential thinking tool that facilitates step-by-step problem-solving with dynamic thought adjustment, branching paths, and iterative refinement capabilities",
+        "list": ["sequential_thinking"]
+      },
+      "config": {
+        "sequential-thinking": {
+          "command": "npx",
+          "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+          "env": {
+            "DISABLE_THOUGHT_LOGGING": "false"
+          }
+        }
+      },
+      "notes": "Optional environment variable DISABLE_THOUGHT_LOGGING can be set to 'true' to disable thought information logging. Supports branching reasoning paths with parameters like branchId and branchFromThought."
+    },
+    {
+      "name": "Context7",
+      "brandFetch": "upstash.com",
+      "description": "Up-to-date code documentation and examples for any library, straight from the source",
+      "serverCategory": "documentation",
+      "useCases": [
+        "Access current library documentation and code examples",
+        "Prevent outdated or hallucinated code generation",
+        "Get version-specific API information",
+        "Search for implementation examples from official docs",
+        "Stay updated with latest library features"
+      ],
+      "tags": ["documentation", "code-examples", "libraries", "api-reference", "up-to-date", "developer-tools", "context"],
+      "metadata": {
+        "transportMethod": "http",
+        "authMethod": "bearer",
+        "npmPackage": null,
+        "httpsUrl": "https://mcp.context7.com/mcp",
+        "version": "latest",
+        "lastUpdated": "2025-10-06",
+        "provider": "Upstash",
+        "credentialDocs": {
+          "CONTEXT7_API_KEY": "https://context7.com/dashboard"
+        }
+      },
+      "toolsInfo": {
+        "count": 2,
+        "summary": "Library search and documentation retrieval for up-to-date code examples",
+        "list": [
+          "resolve-library-id",
+          "get-library-docs"
+        ]
+      },
+      "config": {
+        "context7": {
+          "url": "https://mcp.context7.com/mcp",
+          "headers": {
+            "Authorization": "Bearer {CONTEXT7_API_KEY}"
+          }
+        }
+      },
+      "notes": "Optional API key provides higher rate limits and access to private repositories."
+    }
+  ]
+}

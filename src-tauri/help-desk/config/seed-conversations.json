@@ -1,0 +1,109 @@
+{
+  "conversations": [
+    {
+      "title": "What are workspaces?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are workspaces?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Understanding Workspaces\n\nWorkspaces are **isolated environments** that help you organize different projects or contexts. Think of them like browser tabs - each with its own:\n\n• **Conversations & history** - Separate for each workspace\n• **Connected tools (MCP servers)** - Different capabilities per workspace\n• **Custom prompts** - Workspace-specific templates\n• **System instructions** - Tailored AI behavior\n• **Screen state** - Each workspace remembers which screen you were on\n\n### Workspace Navigation\nSwitch between workspaces using:\n- **Dropdown**: Click the workspace selector in the sidebar\n- **2-finger swipe**: Swipe left/right on trackpad\n- **Tab behavior**: Each workspace preserves its own state like browser tabs"
+        },
+        {
+          "role": "user",
+          "content": "Can I customize each workspace differently?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Workspace Customization\n\nYes! Each workspace is fully customizable:\n\n### 1. **System Prompt**\nSet instructions that shape how I respond in this workspace:\n- Technical workspace → More code-focused responses\n- Creative workspace → More exploratory ideas\n- Research workspace → Academic tone and citations\n\n**To customize**: Click the workspace name/category badge in sidebar → Opens Configure screen\n\n### 2. **MCP Servers**\nConnect different tools per workspace:\n- **Development workspace** → Git, filesystem, database tools\n- **Research workspace** → Web search, document tools\n- **Writing workspace** → Grammar, style checkers\n\n**To add servers**: Navigate to Resources screen → MCP Server Browser tab\n\n### 3. **Visual Theme**\nEach workspace has its own category badge with associated colors for quick recognition.\n\n### 4. **Prompts Library**\nSave workspace-specific prompts for common tasks in the Prompts screen."
+        }
+      ]
+    },
+    {
+      "title": "What are MCP servers?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are MCP servers?"
+        },
+        {
+          "role": "assistant",
+          "content": "## MCP Servers Explained\n\n**MCP (Model Context Protocol) servers** extend my capabilities by connecting external tools and services. Without them, I can only chat. With them, I can:\n\n### Current Capabilities\n- 🔍 **Search the web** - Real-time information via search engines\n- 📁 **Access files** - Read/write documents on your system\n- 🗄️ **Query databases** - SQL databases, vector stores, key-value stores\n- 🔧 **Run commands** - Execute scripts and system operations\n- 🔗 **API integrations** - Connect to Slack, GitHub, Google Drive, etc.\n- 🛠️ **Custom tools** - Build specialized workflows with your own MCP servers\n\n### How They Work\nEach workspace can connect **multiple MCP servers simultaneously**, with tools running independently and even in parallel during conversations.\n\nThink of them as **plugins** that extend what I can do for you!"
+        },
+        {
+          "role": "user",
+          "content": "How do I connect one?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Connecting MCP Servers\n\n### Quick Start:\n1. Navigate to the **Resources** screen (in sidebar)\n2. Click **MCP Server Browser** tab\n3. Browse available servers in three categories:\n   - **My Servers**: Your configured servers\n   - **Community Servers**: Community-contributed servers\n   - **Official Servers**: Provider-built servers\n4. Click a server card to view details\n5. Click **Configure** button\n6. Fill in configuration:\n   - Command and arguments (auto-filled for supported servers)\n   - Environment variables (API keys, endpoints)\n   - Optional vault credentials for reusable values\n7. Click **Test Connection** to verify\n8. Click **Save** to add to workspace\n\n### Server States:\n- 🟢 **Connected** - Ready to use, tools available\n- 🔴 **Disconnected** - Click to reconnect\n- ⚠️ **Error** - Check configuration in Resources screen\n\n### Pro Tips:\n- Each workspace can have different servers\n- Servers auto-reconnect when switching workspaces\n- Multiple servers can run simultaneously\n- Tools execute in real-time during conversations"
+        }
+      ]
+    },
+    {
+      "title": "What are prompts?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are prompts?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Understanding Prompts\n\n**Prompts** are reusable instruction templates with variable support. They help you:\n\n### Benefits\n- ⚡ **Save time** - No retyping common requests\n- 🎯 **Maintain consistency** - Same structure every time\n- 🔄 **Create workflows** - Complex multi-step processes\n- 📋 **Share knowledge** - Standardized approaches\n- 🔧 **Workspace-scoped** - Each workspace has its own prompt library\n\n### Example Prompt:\n**Name:** Code Review\n```\nAnalyze the following {{language}} code for potential bugs\nand performance issues:\n\n{{code}}\n\nFocus on {{focus_area}} and provide specific recommendations.\n```\n\nVariables like `{{language}}`, `{{code}}`, and `{{focus_area}}` create input fields when you use the prompt."
+        },
+        {
+          "role": "user",
+          "content": "How do I use and create them?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Using & Creating Prompts\n\n### Using Prompts:\n1. **Quick Access**: Type `/` in the chat input\n2. **Browse**: Use arrow keys to navigate available prompts\n3. **Select**: Press Tab or Enter to choose a prompt\n4. **Fill Variables**: Tab jumps between `{{variable}}` input fields\n5. **Send**: Press Enter when ready\n\n### Creating New Prompts:\n1. Navigate to **Prompts** screen in sidebar\n2. Click **New Prompt** button\n3. Enter prompt name and description\n4. Write your template using `{{variable_name}}` syntax for dynamic parts\n5. Save to your workspace prompt library\n\n### Workflow Extraction (AI-Powered):\n**Convert conversations into reusable prompts:**\n1. After completing a useful conversation\n2. Click the **Workflow** button (✨ magic wand icon) below the chat input\n3. AI analyzes your conversation and extracts key patterns\n4. Generated prompt includes variable placeholders for dynamic parts\n5. Review, edit, and save to your prompt library\n\n**Try it now:** Type `/` in any chat to see available prompts!"
+        }
+      ]
+    },
+    {
+      "title": "What are resources?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What are resources?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Understanding Resources\n\n**Resources** are files and documents you attach to conversations for context. Think of them as bringing your actual work into the chat:\n\n### Types of Resources\n- 📄 **Documents** - PDFs, Markdown, plain text files\n- 🖼️ **Images** - PNG, JPG, GIF, WebP, SVG (with zoom, rotation, EXIF viewer)\n- 📊 **Data files** - JSON (tree viewer), CSV/TSV (table display)\n- 💻 **Code** - All major programming languages\n\n### How to Attach Resources:\n\n**Keyboard Shortcut**:\n- Type `:` in the chat input\n- Resource browser opens\n- Browse or search available resources\n- Select file to attach\n- File appears as resource chip above input\n\n**Drag & Drop**:\n- Drag file from your system\n- Drop onto Open Luigi window\n- Visual feedback shows drop zone\n- File automatically attached\n\n**Google Drive Integration** (with MCP server):\n- Type `:` to open browser\n- Browse Google Drive files via MCP resources\n\n**Note:** Resources stay attached throughout the conversation for continuous context."
+        },
+        {
+          "role": "user",
+          "content": "What can you do with my resources?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Working with Resources\n\n### Common Tasks:\n- **Analyze data** → Find patterns in spreadsheets and JSON files\n- **Review code** → Suggest improvements and identify bugs\n- **Extract text** → Pull content from images and PDFs\n- **Compare files** → Spot differences between versions\n- **Generate summaries** → Distill key points from documents\n- **Answer questions** → Reference documentation during conversations\n\n### Smart Preview Features:\n- 🔍 **Image Viewer** - Zoom, rotation, EXIF data, transparency support\n- 🌳 **JSON Tree** - Expand/collapse nodes for easy navigation\n- 📊 **CSV/TSV Tables** - Column statistics and formatted display\n- 📄 **PDF Pages** - Page-by-page processing and text extraction\n- 💬 **Markdown Rendering** - Formatted preview of documentation\n\n### Resource Management:\n- **Global Pool**: Resources available across conversations\n- **Quick Access**: Recently used files appear first\n- **Deduplication**: Same file won't be uploaded twice\n- **File Preview**: See content before attaching to conversation\n\n**Try it:** Type `:` in chat input to browse and attach resources!"
+        }
+      ]
+    },
+    {
+      "title": "Getting started guide",
+      "messages": [
+        {
+          "role": "user",
+          "content": "How do I get started with this app?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Welcome to Open Luigi! 🚀\n\nLet me help you get oriented with a quick tour:\n\n### 1. **Your Current Location**\nYou're in the **Help Desk** - your home workspace for learning and general tasks.\n\n### 2. **Core Concepts**\n- **Workspaces** = Isolated environments (like browser tabs)\n- **MCP Servers** = Tool connections (your superpowers)\n- **Prompts** = Reusable templates (your shortcuts)\n- **Resources** = Files and documents for context\n\n### 3. **Essential Navigation**\n**Sidebar Screens** (left):\n- **Chat** (💬) - Active conversation\n- **Chats** (📋) - Conversation list\n- **Prompts** (⚡) - Template library\n- **Resources** (📁) - Files and MCP server management\n\n**Top Elements**:\n- **Workspace Selector** - Switch between workspaces\n- **Category Badge** - Visual workspace indicator\n\n**Bottom Left**:\n- **User Menu** - Access settings and account options\n\n### 4. **Keyboard Shortcuts**\n- `/` - Use prompts\n- `:` - Attach resources\n- `Enter` - Send message\n- `Shift+Enter` - New line"
+        },
+        {
+          "role": "user",
+          "content": "What should I try first?"
+        },
+        {
+          "role": "assistant",
+          "content": "## Recommended First Activities\n\n### 1. **Explore These Help Conversations** 📚\nCheck out the other conversations in your sidebar - they explain all the key concepts!\n\n### 2. **Create Your First Custom Workspace** 🏢\n- Look for **Add Workspace** button in the sidebar\n- Follow the setup wizard\n- Name it for your use case:\n  - \"Development\" for coding projects\n  - \"Research\" for learning and investigation\n  - \"Writing\" for content creation\n- Customize with a system prompt if desired\n\n### 3. **Connect an MCP Server (Optional)** 🔧\nIf you want extended capabilities:\n1. Navigate to **Resources** screen in sidebar\n2. Click **MCP Server Browser** tab\n3. Browse available servers:\n   - Try **brave-search** for web access\n   - Or **filesystem** for file management\n   - Or **sqlite** for database queries\n4. Click **Configure** → Fill in settings → **Test Connection** → **Save**\n\n### 4. **Try Keyboard Shortcuts** ⌨️\n- Type `/` to browse prompt templates\n- Type `:` to attach files to conversations\n- These make workflows much faster!\n\n### 5. **Extract Your First Workflow** 💾\nAfter any useful conversation:\n- Click the **Workflow** button (✨) below chat input\n- AI extracts patterns and creates a reusable prompt\n- Save to your prompt library for future use\n\n**Most importantly:** Just start chatting! I'm here to help with any questions or tasks you have."
+        }
+      ]
+    }
+  ]
+}

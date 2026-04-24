@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading Open Luigi</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #EDEDED;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .splash-container {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #EDEDED;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+    
+    /* Dark mode support */
+    @media (prefers-color-scheme: dark) {
+      html, body {
+        background-color: #2B2B2F;
+      }
+      
+      .splash-container {
+        background-color: #2B2B2F;
+      }
+    }
+    
+    .logo-container {
+      margin-bottom: 32px;
+    }
+    
+    @keyframes pulse-opacity {
+      0% { opacity: 1; }
+      50% { opacity: 0.2; }
+      100% { opacity: 1; }
+    }
+    #top-right { animation: pulse-opacity 2.25s infinite; animation-delay: 0s; }
+    #top-center-bot { animation: pulse-opacity 2.25s infinite; animation-delay: 0.25s; }
+    #top-center-top { animation: pulse-opacity 2.25s infinite; animation-delay: 0.5s; }
+    #top-left { animation: pulse-opacity 2.25s infinite; animation-delay: 0.75s; }
+    #center-left-top { animation: pulse-opacity 2.25s infinite; animation-delay: 1s; }
+    #center-left-bot { animation: pulse-opacity 2.25s infinite; animation-delay: 1.25s; }
+    #bot-left { animation: pulse-opacity 2.25s infinite; animation-delay: 1.5s; }
+    #bot-center-top { animation: pulse-opacity 2.25s infinite; animation-delay: 1.75s; }
+    #bot-center-bot { animation: pulse-opacity 2.25s infinite; animation-delay: 2s; }
+    #bot-right { animation: pulse-opacity 2.25s infinite; animation-delay: 2.25s; }
+  </style>
+</head>
+<body>
+  <div class="splash-container">
+    <div class="logo-container">
+      <svg 
+        width="64" 
+        height="64" 
+        viewBox="0 0 171.97916 171.97917" 
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="Open Luigi Logo"
+      >
+        <title>Open Luigi Logo</title>
+        <g style="fill: #6961eb;">
+          <path id="top-right" d="M116.417 54.657v-50l50 50z"/>
+          <path id="top-center-top" d="M59.42 5.128h48l-48 48Z"/>
+          <path id="top-center-bot" d="M112.03 54.715h-48l48-48Z"/>
+          <path id="top-left" d="M54.897 55.715h-50l50-50Z"/>
+          <path id="center-left-top" d="M54.439 59.761v48l-48-48Z"/>
+          <path id="center-left-bot" d="M4.851 112.37v-48l48 48Z"/>
+          <path id="bot-left" d="M55.033 117.475v50l-50-50z"/>
+          <path id="bot-center-top" d="M59.42 117.417h48l-48 48z"/>
+          <path id="bot-center-bot" d="M112.03 167.004h-48l48-48z"/>
+          <path id="bot-right" d="M116.553 116.417h50l-50 50z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg1" width="650" height="650" version="1.1" viewBox="0 0 171.979 171.979">
+  <g id="layer1">
+    <!-- Following the C pattern from top-right, counter-clockwise -->
+    <path id="top-right" d="M116.417 54.657v-50l50 50z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="top-center-top" d="M59.42 5.128h48l-48 48Z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="top-center-bot" d="M112.03 54.715h-48l48-48Z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="top-left" d="M54.897 55.715h-50l50-50Z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="center-left-top" d="M54.439 59.761v48l-48-48Z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="center-left-bot" d="M4.851 112.37v-48l48 48Z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="bot-left" d="M55.033 117.475v50l-50-50z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="bot-center-top" d="M59.42 117.417h48l-48 48z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="bot-center-bot" d="M112.03 167.004h-48l48-48z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+    <path id="bot-right" d="M116.553 116.417h50l-50 50z" style="fill:currentColor;fill-opacity:1;stroke:#fffdfd;stroke-width:0;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0;paint-order:markers fill stroke"/>
+  </g>
+</svg>

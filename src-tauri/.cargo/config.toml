@@ -1,0 +1,20 @@
+[profile.dev]
+# Minimal optimization for faster dev builds
+opt-level = 1
+
+# Line tables only, not full debug symbols
+debug = 1
+
+# Faster linking on macOS
+split-debuginfo = "unpacked"
+
+# Enable incremental compilation
+incremental = true
+
+[profile.dev.package."*"]
+# Optimize dependencies even in dev mode (they change rarely)
+opt-level = 2
+
+[build]
+# Parallel compilation (adjust based on CPU cores)
+jobs = 8

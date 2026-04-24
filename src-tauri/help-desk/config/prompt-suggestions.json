@@ -1,0 +1,15 @@
+{
+  "workflowStarters": [
+    "Help me set up my first workspace",
+    "Show me how to connect my apps",
+    "I want to set up Open Luigi!"
+  ],
+  "conversationStarters": [
+    "What is a workspace?",
+    "Why are prompts useful?",
+    "How do I manage my resources?",
+    "Are my API keys safe?",
+    "How does my AI use my apps?",
+    "Can I report an issue?"
+  ]
+}
